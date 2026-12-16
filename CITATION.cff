@@ -1,38 +1,45 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite the versioned software release and the accompanying manuscript."
+message: "Please cite the accompanying manuscript and the exact versioned research archive used."
 title: "Endpoint Coordinate: Lean 4 Formalization"
 type: software
-version: "1.0.0"
-doi: "10.5281/zenodo.23221389"
-date-released: 2026-10-07
+version: "1.0.1"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23221388"
+    description: "Concept DOI for all archive versions; use the version-specific DOI for an exact snapshot."
 authors:
   - family-names: "Małmyga"
     given-names: "Paweł"
 repository-code: "https://github.com/pawelmalmyga-ai/EndpointCoordinate"
 url: "https://github.com/pawelmalmyga-ai/EndpointCoordinate"
 abstract: >-
-  Lean 4 formalization of an exponentially weighted endpoint coordinate for
-  time series, including exact finite-path geometry, the classical Wilder
-  recursion and RSI/log-odds bridge, exact Wilder effective length, Gaussian
-  and Laplace benchmarks, algebraic checks of defined Student-t calibration
-  formulas, and a finite-variance central limit theorem for normalized linear
-  Wilder rows. Separate artifacts provide a symbolic coefficient audit, a
-  conventional heavy-tail technical note, and a reproducible numerical
-  normality study. Those artifacts are clearly distinguished from Lean
-  theorems.
+  Companion Lean 4 formalization and reproducibility materials for the
+  geometry and statistical normalization of Wilder's RSI and its log odds.
+  The formalization covers exact finite-path identities, the classical Wilder
+  recursion, exponential kernel energy, selected benchmark results, conditional
+  log-odds transfer, and a finite-variance central limit theorem for normalized
+  linear Wilder rows. The accompanying manuscript supplies conventional
+  proofs of the stationary nonlinear limit, a uniform Berry–Esseen bound,
+  and a fourth-order variance expansion. Separate materials provide exact
+  symbolic calculations, a heavy-tail technical note, and reproducible
+  synthetic numerical audits.
 keywords:
   - Lean 4
   - formal verification
   - exponential smoothing
   - effective sample size
-  - log-odds
-  - RSI
+  - log odds
+  - Relative Strength Index
+  - cross-lookback normalization
   - central limit theorem
-  - numerical normality audit
+  - variance expansion
 preferred-citation:
-  type: article
-  title: "Endpoint Coordinates and Wilder's Log-Odds RSI: Exact Geometry, Effective Length, and Finite-Horizon Normalization"
+  type: unpublished
+  title: "Endpoint Coordinates and Wilder's Log-Odds RSI: Geometry and Statistical Foundations of Cross-Lookback Normalization"
   authors:
     - family-names: "Małmyga"
       given-names: "Paweł"
   year: 2026
+  doi: "10.2139/ssrn.7715899"
+  url: "https://ssrn.com/abstract=7715899"
+  notes: "September 2026 — revised December 2026. SSRN working paper."

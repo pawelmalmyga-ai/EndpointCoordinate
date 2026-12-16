@@ -1,8 +1,10 @@
 # Supplementary materials
 
 This directory contains reproducibility and review materials accompanying
-*Endpoint Coordinates and Wilder's Log-Odds RSI: Exact Geometry, Effective
-Length, and Finite-Horizon Normalization*.
+[*Endpoint Coordinates and Wilder's Log-Odds RSI: Geometry and Statistical
+Foundations of Cross-Lookback Normalization*](../manuscript/Endpoint_Coordinate_Formalized.pdf),
+September 2026 — revised December 2026. The supplementary research artifacts
+remain unchanged from the original public release.
 
 ## Contents
 

@@ -41,7 +41,7 @@ mathematics. The SymPy audit checks finite symbolic coefficient calculations,
 not analytic remainder bounds. The numerical normality audit is synthetic
 evidence, not a proof and not a test on market data.
 
-## Publication sequence
+## Historical publication sequence (v1.0.0)
 
 1. Commit the final release files and wait for a green CI run.
 2. Run the manually triggered `Create Release` workflow with tag `v1.0.0`; it
@@ -52,7 +52,7 @@ evidence, not a proof and not a test on market data.
 The repository includes a manually triggered release workflow. It does not
 create releases merely because `lean-toolchain` changes.
 
-## Post-publication metadata
+## Historical post-publication metadata plan (v1.0.0)
 
 The absence of an arXiv identifier or journal DOI is not a release blocker.
 When either identifier becomes available:
@@ -72,3 +72,26 @@ When either identifier becomes available:
 > accompanying repository. Formal verification establishes derivability from
 > the stated assumptions; it does not establish the empirical suitability of
 > those assumptions for financial returns.
+
+## December 2026 revision — release checklist
+
+Planned archive tag: `v1.0.1`. The original `v1.0.0` release and its
+version-specific DOI (10.5281/zenodo.23221389) are retained. The manuscript
+cites the unchanged Lean formalization at commit `1d8013c`.
+
+Complete and record the following checks before or during publication:
+
+- [ ] Verify approved PDF and synchronized TeX are installed.
+- [ ] Review documentation diff and internal links.
+- [ ] Validate `CITATION.cff` and verify paper metadata.
+- [ ] Confirm Lean sources, dependencies, symbolic audit and supplements are unchanged.
+- [ ] Commit the revision and confirm green CI for the selected commit.
+- [ ] Create the new release without moving the original tag.
+- [ ] Attach the revised main PDF and the three unchanged supplementary PDFs.
+- [ ] Confirm the Zenodo archive and its new version-specific DOI under concept
+      DOI 10.5281/zenodo.23221388.
+- [ ] Revise the existing SSRN record (10.2139/ssrn.7715899).
+- [ ] Verify that the archive, GitHub release and SSRN record identify the intended revision.
+
+The new archive DOI and actual release date must not be inferred from the
+previous release. The concept DOI identifies the archive across versions.

@@ -1,5 +1,7 @@
 # Formalization map
 
+Companion to the [December 2026 research manuscript](manuscript/Endpoint_Coordinate_Formalized.pdf). The formalization cited there is the original `v1.0.0` release at commit `1d8013c`; the Lean declarations are unchanged.
+
 This document maps the mathematical claims of the endpoint-coordinate project
 to named Lean declarations. It is a guide to the formal source, not a
 replacement for the theorem types themselves.
@@ -319,7 +321,7 @@ a separate theorem.
 
 ## 12. Statements deliberately outside the formalized scope
 
-The repository does not prove:
+The following statements are outside the Lean-verified scope:
 
 - that observed financial returns are IID;
 - that a particular market follows a Gaussian, Laplace, or Student-t law;
@@ -334,13 +336,15 @@ The repository does not prove:
 - existence of a Student-t probability measure satisfying
   `HasUnitVarianceStudentMomentProfile`;
 - the Berry--Esseen theorem for the full nonlinear log-odds coordinate;
-- that the practical `2/sqrt(n-1)` AdaptiveRSI scale is an exact universal
+- that the earlier empirical `2/sqrt(n-1)` RSI scale is an exact universal
   theorem;
 - that a trading strategy is profitable;
 - any empirical result based on a market dataset.
 
-Those are modeling or empirical questions and should be documented separately
-from the kernel-checked mathematical layer.
+The main manuscript proves the stationary nonlinear limit, the Berry–Esseen bound
+and analytic variance-remainder estimates by conventional arguments. The heavy-tail
+localization argument appears in the companion technical note. These proofs,
+modeling questions and empirical evidence are distinct from the kernel-checked layer.
 
 ## 13. External supplements
 

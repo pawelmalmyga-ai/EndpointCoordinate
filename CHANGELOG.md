@@ -7,7 +7,20 @@ semantic version tags.
 
 ## [Unreleased]
 
-No changes recorded.
+### Changed
+
+- Replaced the main manuscript and synchronized LaTeX source with the December
+  2026 revision, titled *Endpoint Coordinates and Wilder's Log-Odds RSI:
+  Geometry and Statistical Foundations of Cross-Lookback Normalization*.
+- Clarified assumptions, initialization, the domain of the lookback parameter,
+  the normal approximation and the analytic variance expansion. Corrected the
+  statement of the expected remainder in the direct coefficient check.
+- Streamlined the manuscript and project documentation and expanded the
+  bibliography, including a citation to the original formalization release.
+- Updated citation metadata and distinguished the SSRN paper identifier,
+  Zenodo concept DOI and version-specific archive identifiers.
+- Preserved the Lean source, pinned dependencies, symbolic audit, numerical
+  outputs, supplementary reports and original public release unchanged.
 
 ## [1.0.0] - 2026-09-28
 
